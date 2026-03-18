@@ -1,0 +1,125 @@
+:root {
+  font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #111827;
+  background: #f3f4f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: radial-gradient(circle at top right, #dbeafe 0%, #f3f4f6 50%, #e5e7eb 100%);
+}
+
+.card {
+  width: min(760px, 100%);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 20px 60px rgba(17, 24, 39, 0.16);
+  padding: 28px;
+}
+
+.badge {
+  margin: 0 0 8px;
+  display: inline-flex;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #2563eb;
+  background: #dbeafe;
+  border-radius: 999px;
+  padding: 6px 12px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.1;
+  color: #111827;
+}
+
+.subtitle {
+  margin: 12px 0 0;
+  color: #4b5563;
+}
+
+.controls {
+  margin-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.button {
+  border: none;
+  border-radius: 12px;
+  padding: 11px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.12s ease;
+}
+
+.button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.primary {
+  color: #ffffff;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.35);
+}
+
+.ghost {
+  color: #1d4ed8;
+  background: #e0e7ff;
+}
+
+.joke-box {
+  margin-top: 20px;
+  border-radius: 16px;
+  padding: 18px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  min-height: 160px;
+}
+
+.setup {
+  margin: 0;
+  color: #111827;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.punchline {
+  margin: 12px 0 0;
+  color: #1f2937;
+  font-size: 18px;
+}
+
+.state {
+  margin: 0;
+  color: #374151;
+}
+
+.error {
+  color: #b91c1c;
+}

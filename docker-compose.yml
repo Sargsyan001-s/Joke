@@ -1,0 +1,39 @@
+version: "3"
+services:
+  api:
+    #если ошибка и приложение упало, то  автоматически перезапускать приложение будет 
+    restart: always
+    build: ./api
+    #внешний и внутренний
+    ports: 
+      - 5556:5000
+  frontend:
+    restart: always
+    build: ./frontend
+    ports: 
+      - 7801:8900
+  mysql:
+    restart: always
+    image: mysql
+    environment:
+    #чтоб был точно таким же как в файле
+      MYSQL_ROOT_PASSWORD: passwordjoke
+      MYSQL_DATABASE: joke_db
+    #хранилище докера, он автоматически вытягивает данные при запуске
+    volumes:
+      - mysql_data:/var/lib/mysql
+  #веб версия субд
+  adminer: 
+    restart: always
+    image: adminer
+    ports:
+      - 2383:8080
+
+#обьявляем
+volumes:
+  mysql_data:
+
+#localhost это тот пк относительно того приложение которое отсылает запрос
+# js обычно через внешний только обращается
+
+#docker-compose up для запуска
